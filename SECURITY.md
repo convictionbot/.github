@@ -1,6 +1,6 @@
 # Security Policy
 
-Scanny takes the security of its bots, APIs, authentication boundaries, and community infrastructure seriously.
+This policy covers the Discord and Telegram bots, APIs, authentication systems, and community infrastructure at Conviction.bot.
 
 ## Reporting a Vulnerability
 
@@ -8,7 +8,7 @@ Scanny takes the security of its bots, APIs, authentication boundaries, and comm
 
 Use GitHub's **Private Vulnerability Reporting** on the affected repository:
 
-- **Scanny (`scanny-cash/scanny`):** [Report a vulnerability privately](https://github.com/scanny-cash/scanny/security/advisories/new)
+- [Report a vulnerability privately in `convictionbot/scanny`](https://github.com/convictionbot/scanny/security/advisories/new)
 
 Include as much of the following as you safely can:
 
@@ -27,7 +27,7 @@ Please never include real private keys, seed phrases, production tokens, or pers
 
 ## Scope
 
-In scope for `scanny-cash` repositories:
+In scope for `convictionbot` repositories:
 
 - Authentication and authorization (Ed25519 vault wallet proof, admin session handling, CORS/origin checks)
 - Webhook signature verification (HMAC replay/timing flaws) and scoped export token boundaries
@@ -43,4 +43,4 @@ Out of scope:
 
 ## Architecture Boundaries
 
-Public `scanny-cash` repositories are read-only analytics and bot codebases. They do not hold live trading signers, vault private keys, or production credentials.
+Public `convictionbot` repositories are read-only analytics and bot codebases. They do not hold live trading signers, vault private keys, or production credentials.
