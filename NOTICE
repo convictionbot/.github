@@ -1,5 +1,9 @@
 Copyright (c) 2026 Scanny. All rights reserved.
 
-The brand assets in this repository (including `assets/scanny-avatar.png` and
-`assets/scanny-banner.png`), names, and marks are proprietary to Scanny and are
-not covered by the MIT License used for source code in `scanny-cash/scanny`.
+The Scanny brand assets (including `assets/scanny-avatar.png` and
+`assets/scanny-banner.png`), names, and marks are proprietary to Scanny.
+
+The MIT License for the source code in `convictionbot/scanny` does not
+cover the Scanny or Conviction.bot names, marks, or artwork in this
+repository, including `assets/conviction-avatar.png` and
+`assets/conviction-banner.jpg`.

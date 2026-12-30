@@ -1,20 +1,26 @@
 <p align="center">
-  <a href="https://scanny.cash"><img src="../assets/scanny-banner.png" alt="Scanny — Social Trading Rewards" width="100%" /></a>
+  <a href="https://conviction.bot/"><img src="../assets/conviction-banner.jpg" alt="Conviction.bot" width="100%" /></a>
 </p>
 
-<h3 align="center">Social Trading Rewards</h3>
-<p align="center">Call the play. Track the performance. Build your reputation.</p>
-<p align="center"><a href="https://scanny.cash">Website</a> · <a href="https://github.com/scanny-cash/scanny">Source code</a> · <a href="https://github.com/scanny-cash/scanny/issues">Issues</a></p>
+<h3 align="center">Track Solana calls on Discord&nbsp;and&nbsp;Telegram</h3>
+<p align="center">
+  <a href="https://conviction.bot/">Trade desk</a> ·
+  <a href="https://conviction.bot/watchlist">Scanner</a> ·
+  <a href="https://conviction.bot/docs.html">Docs</a> ·
+  <a href="https://conviction.bot/rules.html">Rules</a>
+</p>
 
-Scanny tracks Solana token callouts made in Discord and Telegram, turning them into a record of caller performance. Communities can scan tokens, review calls as they develop, and recognize qualifying callers through a rewards program.
+**Who called it first?** Connie records who submitted each call and when. Even after the chat moves on, your group can see how the token performed from that moment.
 
-### Explore Scanny
+### Make a call with Connie
 
-| | |
-| :--- | :--- |
-| **Token scanner** | Market data and risk indicators for Solana contract addresses. |
-| **Caller analytics** | Track calls, peak performance and caller history. |
-| **Shareable cards** | Animated PnL and earnings cards for sharing results. |
-| **Caller rewards** | Eligibility and certification with an admin-reviewed reward workflow. |
+1. Send `/scan` followed by the token’s Solana mint address in a group with Connie installed.
+2. Check the address and risk indicators. Press **Submit** to record your call. A scan alone is a preview.
+3. Use `/pnl` to see how the token has moved since your call.
 
-Scanny is an analytics and rewards tool, not an automated trading service. Market data and historical performance are not guarantees of future results.
+For a paper trade, press **Entry** and later **Exit** to save two quotes. Connie places no orders and needs no wallet.
+
+### Public repositories
+
+- [scanny](https://github.com/convictionbot/scanny) — Solana scanner, Discord and Telegram bots, and dashboard.
+- [scanny-algorithms](https://github.com/convictionbot/scanny-algorithms) — Scoring, risk checks and paper trade simulations.
